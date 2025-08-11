@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fitness Pro | Academia de Musculação e Fitness</title>
+    <meta name="description" content="Fitness Pro - Transforme seu corpo, transforme sua vida. Planos, aulas, horários, área do aluno e contato." />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1B8BkPpFdMn0Q8Y9Z3SZQe1q6VtWfSXV5cV6C5u91YB1G2x9Z3v6QAnN1V9G8sv9ig==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#home" class="brand" aria-label="Fitness Pro Home">
+          <span class="brand-icon"><i class="fa-solid fa-dumbbell" aria-hidden="true"></i></span>
+          <span class="brand-text">Fitness Pro</span>
+        </a>
+        <nav class="main-nav" aria-label="Navegação principal">
+          <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </button>
+          <ul class="nav-list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#planos">Planos</a></li>
+            <li><a href="#aulas">Aulas e horários</a></li>
+            <li><a href="#aluno">Área do aluno</a></li>
+            <li><a href="#contato">Contato</a></li>
+            <li class="nav-cta"><a class="btn btn-accent" href="#contato">Aula experimental</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section id="home" class="hero" aria-label="Página inicial">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <h1>Transforme seu corpo, transforme sua vida</h1>
+          <p>Treinos modernos, professores qualificados e um ambiente feito para você evoluir.</p>
+          <div class="hero-actions">
+            <a href="#contato" class="btn btn-primary">Faça uma aula experimental</a>
+            <a href="#planos" class="btn btn-outline">Conheça os planos</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sobre nós -->
+      <section id="sobre" class="section about">
+        <div class="container">
+          <div class="section-head">
+            <h2>Sobre nós</h2>
+            <p>Somos uma academia focada em resultados, saúde e bem-estar. Acreditamos que constância e acompanhamento de qualidade mudam vidas.</p>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-card">
+              <div class="icon"><i class="fa-solid fa-bullseye"></i></div>
+              <h3>Missão</h3>
+              <p>Proporcionar experiências de treino seguras, motivadoras e eficazes para todas as pessoas.</p>
+            </div>
+            <div class="about-card">
+              <div class="icon"><i class="fa-solid fa-eye"></i></div>
+              <h3>Visão</h3>
+              <p>Ser referência em fitness e qualidade de vida, inspirando mudanças positivas na comunidade.</p>
+            </div>
+            <div class="about-card">
+              <div class="icon"><i class="fa-solid fa-heart"></i></div>
+              <h3>Valores</h3>
+              <p>Respeito, empatia, excelência, inovação e compromisso com o resultado.</p>
+            </div>
+          </div>
+
+          <div class="team">
+            <h3>Nosso time</h3>
+            <div class="team-grid">
+              <figure class="team-card">
+                <img src="https://images.unsplash.com/photo-1558611848-73f7eb4001a1?q=80&w=1200&auto=format&fit=crop" alt="Treinador homem sorrindo com braços cruzados" />
+                <figcaption>
+                  <strong>Lucas Martins</strong>
+                  <span>Musculação e HIIT</span>
+                </figcaption>
+              </figure>
+              <figure class="team-card">
+                <img src="https://images.unsplash.com/photo-1543975200-8e313fb04c4a?q=80&w=1200&auto=format&fit=crop" alt="Treinadora mulher auxiliando aluna" />
+                <figcaption>
+                  <strong>Ana Souza</strong>
+                  <span>Pilates e Mobilidade</span>
+                </figcaption>
+              </figure>
+              <figure class="team-card">
+                <img src="https://images.unsplash.com/photo-1594737625785-c6683fc5d6a2?q=80&w=1200&auto=format&fit=crop" alt="Treinador conduzindo aula de spinning" />
+                <figcaption>
+                  <strong>Rafael Lima</strong>
+                  <span>Spinning e Resistência</span>
+                </figcaption>
+              </figure>
+              <figure class="team-card">
+                <img src="https://images.unsplash.com/photo-1552196563-55cd4e45efb3?q=80&w=1200&auto=format&fit=crop" alt="Instrutora de yoga em postura de equilíbrio" />
+                <figcaption>
+                  <strong>Beatriz Alves</strong>
+                  <span>Yoga e Mindfulness</span>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Planos e preços -->
+      <section id="planos" class="section pricing">
+        <div class="container">
+          <div class="section-head">
+            <h2>Planos e preços</h2>
+            <p>Escolha o plano ideal para sua rotina e objetivos.</p>
+          </div>
+
+          <div class="pricing-grid">
+            <article class="price-card">
+              <header>
+                <h3>Básico</h3>
+                <div class="price"><span>R$</span>89<span>/mês</span></div>
+              </header>
+              <ul class="features">
+                <li><i class="fa-solid fa-check"></i> Musculação livre</li>
+                <li><i class="fa-solid fa-check"></i> Avaliação física semestral</li>
+                <li><i class="fa-solid fa-check"></i> Acesso em horário comercial</li>
+              </ul>
+              <button class="btn btn-outline">Assinar</button>
+            </article>
+
+            <article class="price-card featured">
+              <div class="badge">Mais popular</div>
+              <header>
+                <h3>Premium</h3>
+                <div class="price"><span>R$</span>139<span>/mês</span></div>
+              </header>
+              <ul class="features">
+                <li><i class="fa-solid fa-check"></i> Todas as aulas coletivas</li>
+                <li><i class="fa-solid fa-check"></i> Avaliação física trimestral</li>
+                <li><i class="fa-solid fa-check"></i> Horário estendido</li>
+                <li><i class="fa-solid fa-check"></i> 1 Personal/mês</li>
+              </ul>
+              <button class="btn btn-primary">Assinar</button>
+            </article>
+
+            <article class="price-card">
+              <header>
+                <h3>VIP</h3>
+                <div class="price"><span>R$</span>229<span>/mês</span></div>
+              </header>
+              <ul class="features">
+                <li><i class="fa-solid fa-check"></i> Personal exclusivo</li>
+                <li><i class="fa-solid fa-check"></i> Nutricionista parceiro</li>
+                <li><i class="fa-solid fa-check"></i> Acesso total 24/7</li>
+                <li><i class="fa-solid fa-check"></i> Kit boas-vindas</li>
+              </ul>
+              <button class="btn btn-outline">Assinar</button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Aulas e horários -->
+      <section id="aulas" class="section classes">
+        <div class="container">
+          <div class="section-head">
+            <h2>Aulas e horários</h2>
+            <p>Modalidades para todos os níveis, com horários flexíveis.</p>
+          </div>
+
+          <div class="modalities">
+            <span class="tag">Musculação</span>
+            <span class="tag">Yoga</span>
+            <span class="tag">Pilates</span>
+            <span class="tag">Spinning</span>
+            <span class="tag">HIIT</span>
+            <span class="tag">Funcional</span>
+          </div>
+
+          <div class="schedule">
+            <div class="schedule-scroller">
+              <table aria-label="Horários semanais">
+                <thead>
+                  <tr>
+                    <th>Horário</th>
+                    <th>Segunda</th>
+                    <th>Terça</th>
+                    <th>Quarta</th>
+                    <th>Quinta</th>
+                    <th>Sexta</th>
+                    <th>Sábado</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>07:00</td>
+                    <td>HIIT</td>
+                    <td>Yoga</td>
+                    <td>Pilates</td>
+                    <td>HIIT</td>
+                    <td>Spinning</td>
+                    <td>Funcional</td>
+                  </tr>
+                  <tr>
+                    <td>12:00</td>
+                    <td>Musculação</td>
+                    <td>Funcional</td>
+                    <td>Yoga</td>
+                    <td>Pilates</td>
+                    <td>Musculação</td>
+                    <td>Spinning</td>
+                  </tr>
+                  <tr>
+                    <td>18:30</td>
+                    <td>Spinning</td>
+                    <td>Musculação</td>
+                    <td>HIIT</td>
+                    <td>Yoga</td>
+                    <td>Pilates</td>
+                    <td>Musculação</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Área do aluno -->
+      <section id="aluno" class="section student">
+        <div class="container">
+          <div class="section-head">
+            <h2>Área do aluno</h2>
+            <p>Acompanhe seus treinos, pagamentos e agendamentos.</p>
+          </div>
+
+          <div id="student-guest" class="student-guest">
+            <form id="login-form" class="card" aria-label="Formulário de login">
+              <h3>Entrar</h3>
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="login-name">Nome</label>
+                  <input type="text" id="login-name" name="name" placeholder="Seu nome" required />
+                </div>
+                <div class="form-field">
+                  <label for="login-email">Email</label>
+                  <input type="email" id="login-email" name="email" placeholder="voce@email.com" required />
+                </div>
+                <div class="form-field full">
+                  <label for="login-password">Senha</label>
+                  <input type="password" id="login-password" name="password" placeholder="Sua senha" minlength="6" required />
+                </div>
+              </div>
+              <button type="submit" class="btn btn-primary">Entrar</button>
+              <p class="form-hint">Dica: login simulado para demonstração.</p>
+            </form>
+          </div>
+
+          <div id="student-dashboard" class="student-dashboard hidden" aria-live="polite">
+            <div class="dashboard-head">
+              <div>
+                <h3>Olá, <span id="student-name"></span>!</h3>
+                <span class="muted">Bem-vindo à sua área de acompanhamento</span>
+              </div>
+              <div>
+                <button id="logout-btn" class="btn btn-outline small"><i class="fa-solid fa-right-from-bracket"></i> Sair</button>
+              </div>
+            </div>
+
+            <div class="tabs">
+              <button class="tab active" data-tab="treinos">Treinos</button>
+              <button class="tab" data-tab="pagamentos">Pagamentos</button>
+              <button class="tab" data-tab="agendamentos">Agendamentos</button>
+            </div>
+
+            <div class="tab-panels">
+              <div class="tab-panel" id="tab-treinos">
+                <ul class="list">
+                  <li><strong>Seg</strong>: Peito e Tríceps (4x10)</li>
+                  <li><strong>Qua</strong>: Costas e Bíceps (4x10)</li>
+                  <li><strong>Sex</strong>: Pernas e Ombros (4x12)</li>
+                </ul>
+              </div>
+              <div class="tab-panel hidden" id="tab-pagamentos">
+                <ul class="list">
+                  <li>Mensalidade 05/2025 — Pago</li>
+                  <li>Mensalidade 06/2025 — Em aberto</li>
+                </ul>
+              </div>
+              <div class="tab-panel hidden" id="tab-agendamentos">
+                <ul class="list">
+                  <li>Avaliação física — 20/06 às 19:00</li>
+                  <li>Personal com Lucas — 25/06 às 07:00</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contato -->
+      <section id="contato" class="section contact">
+        <div class="container contact-grid">
+          <div class="contact-form card">
+            <h3>Fale com a gente</h3>
+            <form id="contact-form" aria-label="Formulário de contato">
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="c-name">Nome</label>
+                  <input type="text" id="c-name" name="name" placeholder="Seu nome" required />
+                </div>
+                <div class="form-field">
+                  <label for="c-email">Email</label>
+                  <input type="email" id="c-email" name="email" placeholder="voce@email.com" required />
+                </div>
+                <div class="form-field">
+                  <label for="c-phone">Telefone</label>
+                  <input type="tel" id="c-phone" name="phone" placeholder="(11) 99999-9999" />
+                </div>
+                <div class="form-field full">
+                  <label for="c-message">Mensagem</label>
+                  <textarea id="c-message" name="message" rows="4" placeholder="Como podemos ajudar?" required></textarea>
+                </div>
+              </div>
+              <button type="submit" class="btn btn-primary">Enviar</button>
+              <p class="form-hint">Responderemos em até 1 dia útil.</p>
+            </form>
+          </div>
+
+          <div class="contact-info card">
+            <h3>Contato</h3>
+            <ul class="info-list">
+              <li><i class="fa-solid fa-location-dot"></i> Av. Paulista, 1000 - Bela Vista, São Paulo - SP</li>
+              <li><i class="fa-solid fa-phone"></i> (11) 3333-2222</li>
+              <li><i class="fa-solid fa-envelope"></i> contato@fitnesspro.com.br</li>
+              <li><i class="fa-solid fa-clock"></i> Seg-Sex: 6h-22h • Sáb: 8h-14h</li>
+            </ul>
+            <div id="map" class="map" role="region" aria-label="Mapa da localização da academia"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Fitness Pro. Todos os direitos reservados.</p>
+        <div class="social">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="./js/script.js"></script>
+  </body>
+</html>
